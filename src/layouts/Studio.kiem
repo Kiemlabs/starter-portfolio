@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.meta.title }}</title>
+    <meta name="description" data-bind-content="props.meta.description">
+    <link rel="canonical" data-bind-href="props.meta.url">
+    <meta property="og:url" data-bind-content="props.meta.url">
+    <meta property="og:title" data-bind-content="props.meta.title">
+    <meta property="og:description" data-bind-content="props.meta.description">
+    <meta property="og:image" data-bind-content="props.meta.image">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="/style.css">
+
+  </head>
+  <body>
+    <a class="skip" href="#work">Skip to work</a>
+    <header>
+      <a class="brand" href="/">North Room<span aria-hidden="true">◩</span></a>
+      <a href="#studio">Studio ↓</a>
+    </header>
+    <main id="work"><slot /></main>
+    <footer id="studio">
+      <h2>Studio</h2>
+      <p>North Room is a fictional architecture practice in Ghent, Belgium. This portfolio collects three studies in light, material and shelter.</p>
+      <a href="mailto:studio@northroom.example">Contact ↗</a>
+    </footer>
+  </body>
+</html>

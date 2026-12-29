@@ -1,0 +1,6 @@
+{
+  "site": "https://northroom.example",
+  "experimental": {
+    "motion": true
+  }
+}

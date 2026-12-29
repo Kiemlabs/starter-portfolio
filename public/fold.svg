@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660">
+<defs>
+<pattern id="brick" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h32M0 8h32M0 0v8M16 8v8" fill="none" stroke="#382617" opacity=".24"/></pattern>
+<pattern id="slats" width="9" height="5" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#242214" stroke-width="2" opacity=".45"/></pattern>
+<g id="tree"><path d="M0 0v-180" stroke="#2b3129" stroke-width="5"/><path d="M0-294Q-85-70 0-80Q85-70 0-294" fill="#324f3f"/><path d="M0-294v214Q85-70 0-294" opacity=".18"/></g>
+<g id="pane"><path d="M0 0h85v173H0z" fill="#26353b"/><path d="M4 4h77v165H4z" fill="#819293"/><path d="M4 4h77L4 105" fill="#3c5457"/><path d="M43 0v173M0 108h85" stroke="#26353b" stroke-width="4"/></g>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="#e8d1b3" d="M0 0h960v660H0z"/>
+<circle cx="723" cy="145" r="77" fill="#fffadf"/>
+<path d="M0 342Q107 280 354 345T960 340V510H0Z" fill="#324f3f" opacity=".37"/>
+<path d="M0 441h960v219H0z" fill="#b2ac7a"/>
+<g fill="#b38959" color="#5b3827"><use href="#tree" x="176" y="459"/><use href="#tree" x="95" y="471"/>
+<path d="M220 508h530l210 50H408Z" fill="currentColor" opacity=".4"/>
+<path id="shed" d="M193 508V300l148-143 150 143 148-143 149 143v208z"/>
+<use href="#shed" fill="url(#slats)"/>
+<path d="M341 157l150 143v208H341zM639 157l149 143v208H639z" fill="currentColor" opacity=".47"/>
+<path d="M184 309l157-152 150 143 148-143 158 151" stroke="#26282b" stroke-width="10" fill="none"/>
+<use href="#pane" x="255" y="335"/><use href="#pane" x="342" y="335"/>
+<use href="#pane" x="554" y="335"/><use href="#pane" x="641" y="335"/>
+<path d="M491 302v206" stroke="#343432" stroke-width="7"/></g>
+<path d="M0 573h961M0 614h961" stroke="#000" opacity=".16"/>
+<rect width="100%" height="100%" filter="url(#paper)" opacity=".15"/>
+</svg>

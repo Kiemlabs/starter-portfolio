@@ -1,0 +1,15 @@
+<Studio data-bind-meta="meta">
+  <div class="intro">
+    <h1>Selected work</h1>
+    <p>Architecture<br>Ghent, Belgium</p>
+  </div>
+  <div class="gallery">
+    <a data-each="work of works" data-bind-href="work.href" data-bind-id="work.slug">
+      <img data-bind-src="work.image" data-bind-class="work.slug" data-bind-alt="work.alt" width="960" height="660">
+      <div class="caption" data-scroll="fade-up">
+        <h2><small>{{ work.number }} /</small> {{ work.name }}</h2>
+        <span>{{ work.year }} ↗</span>
+      </div>
+    </a>
+  </div>
+</Studio>

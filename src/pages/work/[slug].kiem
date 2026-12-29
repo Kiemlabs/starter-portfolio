@@ -1,0 +1,16 @@
+<Studio data-bind-meta="meta">
+  <article>
+    <a data-bind-href="back">← Selected work</a>
+    <h1>{{ work.name }}</h1>
+    <img data-bind-src="work.image" data-bind-class="work.slug" data-bind-alt="work.alt" width="960" height="660">
+    <div class="copy" data-scroll="fade-up">
+      <div>
+        <p>{{ work.place }} · {{ work.year }}</p>
+        <p>{{ work.kind }}</p>
+        <p>{{ work.detail }}</p>
+      </div>
+      <p>{{ work.story }}</p>
+    </div>
+    <a data-bind-href="next.href">Next project · {{ next.name }} →</a>
+  </article>
+</Studio>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660">
+<defs>
+<pattern id="brick" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h32M0 8h32M0 0v8M16 8v8" fill="none" stroke="#382617" opacity=".24"/></pattern>
+<pattern id="slats" width="9" height="5" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#242214" stroke-width="2" opacity=".45"/></pattern>
+<g id="tree"><path d="M0 0v-180" stroke="#2b3129" stroke-width="5"/><path d="M0-294Q-85-70 0-80Q85-70 0-294" fill="#324f3f"/><path d="M0-294v214Q85-70 0-294" opacity=".18"/></g>
+<g id="pane"><path d="M0 0h85v173H0z" fill="#26353b"/><path d="M4 4h77v165H4z" fill="#819293"/><path d="M4 4h77L4 105" fill="#3c5457"/><path d="M43 0v173M0 108h85" stroke="#26353b" stroke-width="4"/></g>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="#c6d6d3" d="M0 0h960v660H0z"/>
+<circle cx="723" cy="145" r="77" fill="#fffadf"/>
+<path d="M0 342Q107 280 354 345T960 340V510H0Z" fill="#324f3f" opacity=".37"/>
+<path d="M0 441h960v219H0z" fill="#d1c499"/>
+<g fill="#ba7455" color="#764934"><use href="#tree" x="795" y="458"/><use href="#tree" x="865" y="460"/>
+<path d="M120 522h650l190 76H340Z" fill="currentColor" opacity=".4"/>
+<path d="M180 268h555v225H180z"/><path d="M180 268h555v225H180z" fill="url(#brick)"/>
+<path d="M735 268l78 45v180h-78zM180 271h555v62H263z" fill="currentColor"/>
+<path d="M125 242h655v32H125z" fill="#ede6d9"/>
+<path d="M780 242l79 48v30l-79-46z" fill="#b9aba1"/>
+<use href="#pane" x="250" y="319"/><use href="#pane" x="338" y="319"/>
+<path d="M557 328h80v164h-80z" fill="#452f28"/><path d="M562 333h70v159h-70z" fill="#bd926c"/>
+<path d="M562 333h70v159h-70z" fill="url(#slats)"/><circle cx="575" cy="415" r="3" fill="#392f22"/>
+<path d="M121 493h691v30H121z" fill="#f3ede4"/><path d="M501 505h192v18H501z" fill="#bcb1a0"/>
+<use href="#tree" x="102" y="520"/></g>
+<path d="M0 573h961M0 614h961" stroke="#000" opacity=".16"/>
+<rect width="100%" height="100%" filter="url(#paper)" opacity=".15"/>
+</svg>
